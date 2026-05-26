@@ -1,0 +1,41 @@
+﻿# Flutter / Dart
+.dart_tool/
+build/
+.packages
+.pub-cache/
+.pub/
+.flutter-plugins
+.flutter-plugins-dependencies
+coverage/
+
+# Generated / cache
+.gradle/
+android/.gradle/
+android/.kotlin/
+local.properties
+android/local.properties
+*.log
+
+# Android signing secrets
+android/key.properties
+android/app/*.jks
+android/app/*.keystore
+*.jks
+*.keystore
+
+# Secrets / env
+.env
+.env.*
+*.p12
+*.mobileprovision
+*.pem
+*.key
+*service-account*.json
+*firebase-adminsdk*.json
+
+# IDE / system
+.idea/
+.vscode/
+*.iml
+.DS_Store
+Thumbs.db

@@ -1,0 +1,23 @@
+[functions.generate_product_image_embeddings]
+enabled = true
+verify_jwt = true
+import_map = "./functions/generate_product_image_embeddings/deno.json"
+entrypoint = "./functions/generate_product_image_embeddings/index.ts"
+
+[functions.search_product_by_image]
+enabled = true
+verify_jwt = false
+import_map = "./functions/search_product_by_image/deno.json"
+entrypoint = "./functions/search_product_by_image/index.ts"
+
+[functions.process_notification_push_queue]
+enabled = true
+verify_jwt = true
+import_map = "./functions/process_notification_push_queue/deno.json"
+entrypoint = "./functions/process_notification_push_queue/index.ts"
+
+[functions.courier_status_webhook]
+enabled = true
+verify_jwt = false
+import_map = "./functions/courier_status_webhook/deno.json"
+entrypoint = "./functions/courier_status_webhook/index.ts"

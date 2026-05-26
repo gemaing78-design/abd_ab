@@ -1,0 +1,48 @@
+{
+  "project_info": {
+    "project_number": "1020889938679",
+    "project_id": "ali-gym",
+    "storage_bucket": "ali-gym.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1020889938679:android:09c19eb2efcac61a7cb1f2",
+        "android_client_info": {
+          "package_name": "com.example.abd_ab"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAUgJXkNpumQTyJsliJ48_M34sAdk6gGVk"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1020889938679:android:2628e2aca8b9fa197cb1f2",
+        "android_client_info": {
+          "package_name": "com.example.subscribers_app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAUgJXkNpumQTyJsliJ48_M34sAdk6gGVk"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
